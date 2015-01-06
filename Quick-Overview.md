@@ -9,5 +9,6 @@ On each of the hymn page it will show each the hymn paragraph and other extra in
 * Time Signature
 * Music Meter (when applicable)
 
-So, are we gonna type the hymn paragraph one by one?
-I guess at this stage unfortunately it might be the case.. unless have you work with any pdb file parser previously? If we can parse the .pdb file then i can write some quick programme to import the hymns from pdb format to our own database format
+# Data Import
+
+We could use the [SharpPDB](http://blog.drorhelper.com/2008/09/sharppdb-net-class-that-reads-and.html) library to read palm pdb format and import it to our database format. It will at least gives us a head start in the beginning.
