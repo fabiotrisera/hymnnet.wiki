@@ -9,6 +9,6 @@ On each of the hymn page it will show each the hymn paragraph and other extra in
 * Time Signature
 * Music Meter (when applicable)
 
+So, are we gonna type the hymn paragraph one by one?
 
 
-Tim has seen it
