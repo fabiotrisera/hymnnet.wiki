@@ -12,3 +12,5 @@ On each of the hymn page it will show each the hymn paragraph and other extra in
 # Data Import
 
 We could use the [SharpPDB](http://blog.drorhelper.com/2008/09/sharppdb-net-class-that-reads-and.html) library to read palm pdb format and import it to our database format. It will at least gives us a head start in the beginning.
+
+# Awesome!
