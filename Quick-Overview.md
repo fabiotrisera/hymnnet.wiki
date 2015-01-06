@@ -10,5 +10,4 @@ On each of the hymn page it will show each the hymn paragraph and other extra in
 * Music Meter (when applicable)
 
 So, are we gonna type the hymn paragraph one by one?
-
-
+I guess at this stage unfortunately it might be the case.. unless have you work with any pdb file parser previously? If we can parse the .pdb file then i can write some quick programme to import the hymns from pdb format to our own database format
